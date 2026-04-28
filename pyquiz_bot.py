@@ -605,7 +605,7 @@ async def start_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
     # New user - ask for name (Burmese greeting)
     await update.message.reply_text(
-        "Hi, မင်္ဂလာပါ! Hello, let's start practicing.\n\nPlease tell me your name."
+        "Hi, မင်္ဂလာပါ!, let's start practicing.\n\nPlease tell me your name."
     )
     return WAITING_FOR_NAME
 
